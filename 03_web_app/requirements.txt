@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-deepseek
+langchain-community
+langgraph
+chromadb
+sentence-transformers
+tavily-python
+duckduckgo-search
+python-dotenv
