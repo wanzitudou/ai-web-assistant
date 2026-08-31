@@ -24,11 +24,11 @@ st.markdown("支持：时间查询、数学计算、私有知识库检索、联�
 @st.cache_resource
 def load_retriever():
     persist_dir = "./chroma_db_langchain"
-embeddings = HuggingFaceEmbeddings(
-    model_name="paraphrase-MiniLM-L3-v2",   # 更小的模型
-    model_kwargs={'device': 'cpu'},
-    encode_kwargs={'normalize_embeddings': True}
-)
+    embeddings = HuggingFaceEmbeddings(
+        model_name="paraphrase-MiniLM-L3-v2",
+        model_kwargs={'device': 'cpu'},
+        encode_kwargs={'normalize_embeddings': True}
+    )
     vectorstore = Chroma(persist_directory=persist_dir, embedding_function=embeddings)
     return vectorstore.as_retriever(search_kwargs={"k": 5})
 
