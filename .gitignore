@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Chroma vector DB (generated locally on first run, do not commit)
+chroma_db/
+chroma_db_langchain/
+**/chroma_db_langchain/
